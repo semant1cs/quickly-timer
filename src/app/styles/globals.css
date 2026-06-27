@@ -1,0 +1,38 @@
+@import '@fontsource/inter/400.css';
+@import '@fontsource/inter/500.css';
+@import '@fontsource/inter/600.css';
+@import '@fontsource/inter/700.css';
+@import '@fontsource/jetbrains-mono/400.css';
+@import '@fontsource/jetbrains-mono/500.css';
+@import '@fontsource/jetbrains-mono/600.css';
+@import '@fontsource/jetbrains-mono/700.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body, #app { height: 100%; width: 100%; overflow: hidden; }
+  body {
+    font-family: var(--font-sans);
+    background-color: #14141C;
+    color: #F2F2F5;
+    -webkit-font-smoothing: antialiased;
+    user-select: none;
+  }
+  ::-webkit-scrollbar { width: 6px; }
+  ::-webkit-scrollbar-track { background: transparent; }
+  ::-webkit-scrollbar-thumb { background: #2E2E3A; border-radius: 3px; }
+  ::-webkit-scrollbar-thumb:hover { background: #4A4A5A; }
+}
+
+@layer utilities {
+  .font-mono { font-family: "JetBrains Mono", monospace; }
+  .tabular-nums { font-variant-numeric: tabular-nums; }
+  .num-sm  { font-family: "JetBrains Mono", monospace; font-size: 18px; line-height: 1; font-variant-numeric: tabular-nums; }
+  .num-md  { font-family: "JetBrains Mono", monospace; font-size: 28px; line-height: 1; font-variant-numeric: tabular-nums; }
+  .num-lg  { font-family: "JetBrains Mono", monospace; font-size: 40px; line-height: 1; font-variant-numeric: tabular-nums; letter-spacing: -0.02em; }
+  .num-xl  { font-family: "JetBrains Mono", monospace; font-size: 56px; line-height: 1; font-variant-numeric: tabular-nums; letter-spacing: -0.02em; }
+  .section-label { font-size: 10px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #6B6B80; }
+}

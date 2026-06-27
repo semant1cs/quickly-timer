@@ -1,0 +1,16 @@
+export const CMD = {
+  INSERT_SESSION: 'insert_session',
+  GET_SESSIONS_BY_DATE: 'get_sessions_by_date',
+  GET_SESSIONS_RANGE: 'get_sessions_range',
+  FINALIZE_INCOMPLETE: 'finalize_incomplete_sessions',
+  UPSERT_DAILY_SCORE: 'upsert_daily_score',
+  GET_SCORE_BY_DATE: 'get_score_by_date',
+  GET_SCORES_RANGE: 'get_scores_range',
+  SAVE_FORECAST: 'save_forecast',
+  GET_FORECASTS: 'get_forecasts',
+  UPDATE_FORECAST_ACTUAL: 'update_forecast_actual',
+  GET_SETTINGS: 'get_settings',
+  SAVE_SETTINGS: 'save_settings',
+  SEND_NOTIFICATION: 'send_notification',
+  GET_DATA_DIR: 'get_data_dir',
+} as const
