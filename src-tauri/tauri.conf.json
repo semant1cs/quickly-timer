@@ -1,4 +1,4 @@
-﻿{
+{
   "productName": "Quickly Timer",
   "version": "1.0.0",
   "identifier": "com.quickly-timer.app",
@@ -32,12 +32,7 @@
   "bundle": {
     "active": true,
     "targets": "all",
-    "icon": [
-      "icons/32x32.png",
-      "icons/128x128.png",
-      "icons/128x128@2x.png",
-      "icons/icon.ico"
-    ],
+    "icon": ["icons/32x32.png", "icons/128x128.png", "icons/128x128@2x.png", "icons/icon.ico"],
     "windows": {
       "webviewInstallMode": {
         "type": "downloadBootstrapper"

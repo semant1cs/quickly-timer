@@ -1,4 +1,4 @@
-﻿<template>
+<template>
   <div class="px-10 py-10 max-w-[640px] mx-auto flex flex-col gap-8">
 
     <!-- TIMER -->
