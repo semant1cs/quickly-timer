@@ -1,5 +1,5 @@
-[package]
-name = "focus-os"
+﻿[package]
+name = "quickly-timer"
 version = "1.0.0"
 edition = "2021"
 

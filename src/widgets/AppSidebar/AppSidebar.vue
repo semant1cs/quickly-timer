@@ -1,4 +1,4 @@
-<script setup lang="ts">
+﻿<script setup lang="ts">
 import { computed } from 'vue'
 import { useRoute } from 'vue-router'
 import { useFocusScoreStore } from '@/shared/stores/focusScoreStore'
@@ -46,7 +46,7 @@ function isActive(itemRoute: string): boolean {
   >
     <!-- Header -->
     <div class="flex items-center shrink-0 pl-4" style="height: 52px">
-      <span class="text-lg font-semibold text-primary select-none">Focus OS</span>
+      <span class="text-lg font-semibold text-primary select-none">Quickly Timer</span>
     </div>
 
     <!-- Divider -->

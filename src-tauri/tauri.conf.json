@@ -1,7 +1,7 @@
-{
-  "productName": "Focus OS",
+﻿{
+  "productName": "Quickly Timer",
   "version": "1.0.0",
-  "identifier": "com.focusos.app",
+  "identifier": "com.quickly-timer.app",
   "build": {
     "frontendDist": "../dist",
     "devUrl": "http://localhost:1420",
@@ -12,7 +12,7 @@
     "withGlobalTauri": true,
     "windows": [
       {
-        "title": "Focus OS",
+        "title": "Quickly Timer",
         "width": 1100,
         "height": 700,
         "resizable": true,
@@ -46,9 +46,9 @@
         "language": "en-US"
       }
     },
-    "publisher": "Focus OS",
-    "copyright": "Copyright © 2026 Focus OS",
+    "publisher": "Quickly Timer",
+    "copyright": "Copyright © 2026 Quickly Timer",
     "shortDescription": "Pomodoro timer with focus score analytics",
-    "longDescription": "Focus OS is a local-first Pomodoro timer that tracks your work sessions, calculates a daily Focus Score, and provides AI-powered productivity forecasting. All data stays on your device."
+    "longDescription": "Quickly Timer is a local-first Pomodoro timer that tracks your work sessions, calculates a daily Focus Score, and provides AI-powered productivity forecasting. All data stays on your device."
   }
 }

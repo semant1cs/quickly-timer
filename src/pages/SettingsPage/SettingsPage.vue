@@ -1,4 +1,4 @@
-<template>
+﻿<template>
   <div class="px-10 py-10 max-w-[640px] mx-auto flex flex-col gap-8">
 
     <!-- TIMER -->
@@ -124,7 +124,7 @@
       <span class="section-label">About</span>
       <div class="bg-[#22222E] border border-[#2E2E3A] rounded-lg p-5 flex flex-col gap-3">
         <div class="flex items-center justify-between">
-          <span class="text-sm font-medium text-[#F2F2F5]">Focus OS</span>
+          <span class="text-sm font-medium text-[#F2F2F5]">Quickly Timer</span>
           <span class="text-sm text-[#6B6B80]">Version 1.0.0</span>
         </div>
         <p class="text-xs text-[#6B6B80]">All data stored locally. No internet required.</p>
